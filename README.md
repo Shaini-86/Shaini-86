@@ -2,54 +2,65 @@
 
 <p align="center">
   B.Tech Information Technology · Rajalakshmi Engineering College · Class of 2027<br/>
-  Building toward full-stack, AI/ML and cloud engineering.
+  Software development, cloud computing and security.
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=light" alt="Skill icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,mongodb,aws,azure,gcp,git,github,figma&theme=light" alt="Skill icons" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/shainit">LinkedIn</a>
 </p>
 
 ---
 
 ## About
 
-I'm a final-year Information Technology student who enjoys turning ideas into working software, from clean interfaces to the logic behind them. I'm strengthening my fundamentals in Python building full-stack projects, and learning how machine learning and cloud platforms work in practice. I'm open to internships and campus placement opportunities for 2027.
+I'm a final-year Information Technology student interested in cloud security, AI-powered applications and software development. I currently work as a VAPT Engineer Intern at Intellect Design Arena, and my final-year project is an AI-based multi-cloud security risk assessment framework. I'm open to full-time opportunities for 2027.
 
 ## Tech stack
 
 | | |
 |---|---|
 | **Languages** | Python, Java, JavaScript |
-| **Web** | HTML, CSS |
-| **Tools** | Git, GitHub, VS Code |
+| **Web** | HTML5, CSS3, React.js |
+| **Databases** | SQL, MongoDB |
+| **Cloud** | AWS, Microsoft Azure, Google Cloud Platform |
+| **Security** | VAPT, Cloud Security, IAM, NIST CSF, CIS Controls, ISO/IEC 27001 |
+| **AI and ML** | Machine learning, anomaly detection, explainable AI (SHAP), generative AI, prompt engineering |
+| **Tools** | Git, GitHub, Figma |
 
-Frameworks, databases and cloud tools will be added here as my projects use them.
+## Experience
 
-## Focus areas
-
-- **Full-stack development**: building complete apps from interface to backend and database
-- **Artificial intelligence and machine learning**: working with datasets, training models and evaluating results
-- **Cloud computing**: deploying and running applications on cloud platforms
+- **VAPT Engineer Intern**, Intellect Design Arena Ltd., Chennai (present): vulnerability assessment and penetration testing, with documented risk ratings and remediation recommendations for development teams.
+- **UI/UX Design Intern**, Retech Solutions Pvt. Ltd., Chennai (June 2025): designed a travel booking app prototype in Figma, covering wireframes, navigation flows and search, booking and payment screens.
 
 ## Featured projects
 
 | Project | Description | Stack |
 |---|---|---|
+| **CloudShield IQ** *(final-year project, in progress)* | An AI-based multi-cloud security risk assessment and compliance monitoring framework. It collects authorized security metadata from AWS, Azure and GCP into a common schema. Planned work includes SHAP-explained anomaly detection and a compliance engine mapped to NIST, CIS Controls and ISO/IEC 27001. So far: project setup and profiling of 8,000 synthetic security events. | Python, machine learning, AWS, Azure, GCP |
 | [**Building Material Inventory Management System**](https://github.com/Shaini-86/Rr) | A browser-based inventory tracker with a form to add materials by category and a table to view them. | HTML, CSS, JavaScript |
+
+## Other projects
+
+- **Urban Next Pro**: a service-booking platform concept connecting customers with home service providers.
+- **Student Management System**: an application for managing student records, courses and attendance.
 
 ## Coursework and practice
 
-Academic exercises from my degree, kept separate from my projects.
-
 | Repository | Focus | Language |
 |---|---|---|
-| [**Java OOP Programs**](https://github.com/Shaini-86/oops-using-java) | 36 weekly object-oriented programs covering classes, encapsulation and constructors | Java |
+| [**Java OOP Programs**](https://github.com/Shaini-86/oops-using-java) | 36 weekly object-oriented programs | Java |
 | [**Python Practice**](https://github.com/Shaini-86/Shaini-231001186) | Weekly problem-solving exercises | Python |
 
-## Certifications
+## Certifications and achievements
 
-- **Infosys Springboard**: Infosys's online learning platform, where I have completed coursework.
-- **NPTEL**: the National Programme on Technology Enhanced Learning, run by the IITs and IISc, where I have completed coursework.
+- **Generative AI Fundamentals**, Databricks accreditation
+- **Infosys Springboard** and **NPTEL** course certifications
+- **Smart India Hackathon**, participant (2024 and 2025)
+- **Second prize**, paper presentation on Women Safety Clothing
 
 ## GitHub activity
 
