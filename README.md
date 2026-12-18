@@ -1,7 +1,7 @@
 <h1 align="center">Shaini T</h1>
 
 <p align="center">
-  B.Tech Information Technology · Rajalakshmi Engineering College · Class of 2027<br/>
+  B.Tech Information Technology · Rajalakshmi Engineering College · <br/>
   Software development, cloud computing and security.
 </p>
 
