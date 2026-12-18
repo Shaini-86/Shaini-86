@@ -13,7 +13,7 @@
 
 ## About
 
-I'm a final-year Information Technology student who enjoys turning ideas into working software, from clean interfaces to the logic behind them. I'm strengthening my fundamentals in Python and Java, building full-stack projects, and learning how machine learning and cloud platforms work in practice. I'm open to internships and campus placement opportunities for 2027.
+I'm a final-year Information Technology student who enjoys turning ideas into working software, from clean interfaces to the logic behind them. I'm strengthening my fundamentals in Python building full-stack projects, and learning how machine learning and cloud platforms work in practice. I'm open to internships and campus placement opportunities for 2027.
 
 ## Tech stack
 
